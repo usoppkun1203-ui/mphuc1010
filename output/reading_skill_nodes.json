@@ -1,0 +1,399 @@
+{
+  "graph_id": "ENGLISH_EXAM_SKILL_GRAPH",
+  "version": "1.0.0",
+  "total_nodes": 28,
+  "nodes": [
+    {
+      "concept_id": 1,
+      "skill_code": "PRONUNCIATION",
+      "name": "Pronunciation",
+      "name_vi": "Phát âm",
+      "domain": "Phonology",
+      "level": 1,
+      "description": "Nhận diện nguyên âm / phụ âm được gạch chân khác với các từ còn lại",
+      "exam_sections": {
+        "THPT_old": "Q3-4 (2 câu)",
+        "THPT_new": "Không còn tách riêng — lồng vào gap-fill",
+        "THCS": "2-3 câu MC — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 2,
+      "skill_code": "WORD_STRESS",
+      "name": "Word stress",
+      "name_vi": "Trọng âm",
+      "domain": "Phonology",
+      "level": 1,
+      "description": "Nhận diện từ có vị trí trọng âm khác với các từ còn lại",
+      "exam_sections": {
+        "THPT_old": "Q5-6 (2 câu)",
+        "THPT_new": "Không còn tách riêng — lồng vào gap-fill",
+        "THCS": "2 câu MC — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 3,
+      "skill_code": "WORD_MEANING",
+      "name": "Word meaning",
+      "name_vi": "Nghĩa từ vựng",
+      "domain": "Vocabulary",
+      "level": 1,
+      "description": "Hiểu nghĩa từ vựng riêng lẻ, collocation, phrasal verb",
+      "exam_sections": {
+        "THPT_old": "Trong phần Grammar-Vocab MCQ Q11-25",
+        "THPT_new": "Lồng vào gap-fill notice/leaflet/passage",
+        "THCS": "Trong phần Grammar-Vocab MCQ"
+      }
+    },
+    {
+      "concept_id": 4,
+      "skill_code": "SYNONYM_RECOGNITION",
+      "name": "Synonym recognition",
+      "name_vi": "Nhận diện từ đồng nghĩa",
+      "domain": "Vocabulary",
+      "level": 2,
+      "description": "Chọn từ/cụm từ CLOSEST in meaning với từ được gạch chân",
+      "exam_sections": {
+        "THPT_old": "Q7-8 (2 câu) — section riêng",
+        "THPT_new": "Lồng vào reading comprehension",
+        "THCS": "1-2 câu MC (Nghệ An, Phú Yên, Thái Nguyên)"
+      }
+    },
+    {
+      "concept_id": 5,
+      "skill_code": "ANTONYM_RECOGNITION",
+      "name": "Antonym recognition",
+      "name_vi": "Nhận diện từ trái nghĩa",
+      "domain": "Vocabulary",
+      "level": 2,
+      "description": "Chọn từ/cụm từ OPPOSITE in meaning với từ được gạch chân",
+      "exam_sections": {
+        "THPT_old": "Q9-10 (1-2 câu) — section riêng",
+        "THPT_new": "Lồng vào reading comprehension (e.g. Q5 'OPPOSITE in meaning')",
+        "THCS": "1-2 câu MC (Nghệ An, Phú Yên)"
+      }
+    },
+    {
+      "concept_id": 6,
+      "skill_code": "WORD_FORMATION",
+      "name": "Word formation",
+      "name_vi": "Biến đổi dạng từ",
+      "domain": "Vocabulary",
+      "level": 2,
+      "description": "Biến đổi dạng từ (noun→adj, verb→adv, thêm prefix/suffix...). MC hoặc tự luận.",
+      "exam_sections": {
+        "THPT_old": "Không có section riêng — lồng vào Grammar-Vocab MCQ",
+        "THPT_new": "Lồng vào gap-fill (e.g. Q10 competition/competitive/compete/competitively)",
+        "THCS": "HCM: 6 câu tự luận (V. Word forms); Quảng Ngãi: tự luận; Nghệ An: lồng vào MC (Q9, Q36)"
+      }
+    },
+    {
+      "concept_id": 7,
+      "skill_code": "GRAMMAR_STRUCTURE",
+      "name": "Grammar structure",
+      "name_vi": "Cấu trúc ngữ pháp",
+      "domain": "Grammar",
+      "level": 2,
+      "description": "Thì, câu điều kiện, mệnh đề quan hệ, bị động, giới từ, mạo từ, reported speech, wish...",
+      "exam_sections": {
+        "THPT_old": "Q11-25 (15-19 câu) — section lớn nhất",
+        "THPT_new": "Lồng vào gap-fill notice/passage (Q9-14, Q30-40)",
+        "THCS": "10-14 câu MC — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 8,
+      "skill_code": "ERROR_IDENTIFICATION",
+      "name": "Error identification",
+      "name_vi": "Nhận diện lỗi sai",
+      "domain": "Grammar",
+      "level": 3,
+      "description": "Tìm phần gạch chân có lỗi ngữ pháp/từ vựng trong câu",
+      "exam_sections": {
+        "THPT_old": "Q31-33 (3 câu)",
+        "THPT_new": "Không còn section riêng",
+        "THCS": "2-3 câu MC (Nghệ An Q21-23, Phú Yên, Thái Nguyên)"
+      }
+    },
+    {
+      "concept_id": 9,
+      "skill_code": "SENTENCE_PARAPHRASE",
+      "name": "Sentence paraphrase",
+      "name_vi": "Diễn giải câu",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Chọn câu closest in meaning / best paraphrases câu cho trước",
+      "exam_sections": {
+        "THPT_old": "Q28-30 (2 câu) — 'sentence closest in meaning'",
+        "THPT_new": "Lồng vào reading (Q4, Q26 — 'best paraphrases the underlined sentence')",
+        "THCS": "Nghệ An Q29-31, các tỉnh khác: 'sentence rewriting MC'"
+      }
+    },
+    {
+      "concept_id": 10,
+      "skill_code": "SENTENCE_COMBINING",
+      "name": "Sentence combining",
+      "name_vi": "Ghép câu",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Ghép 2 câu thành 1 câu sử dụng connector, mệnh đề quan hệ, participial phrase",
+      "exam_sections": {
+        "THPT_old": "Q26-27 (2 câu) — 'best combines each pair'",
+        "THPT_new": "Không còn section riêng",
+        "THCS": "Nghệ An Q26-27, Sóc Trăng (tự luận 3 câu)"
+      }
+    },
+    {
+      "concept_id": 11,
+      "skill_code": "SENTENCE_TRANSFORMATION",
+      "name": "Sentence transformation",
+      "name_vi": "Viết lại câu",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Viết lại câu giữ nguyên nghĩa (wish, passive, reported speech, conditional, although/despite...). MC hoặc tự luận.",
+      "exam_sections": {
+        "THPT_old": "Lồng vào 'sentence closest in meaning'",
+        "THPT_new": "Không có",
+        "THCS": "HCM Q37-40 (tự luận); Hà Tĩnh Q36-40 (tự luận); Sóc Trăng (tự luận); Quảng Ngãi (tự luận)"
+      }
+    },
+    {
+      "concept_id": 12,
+      "skill_code": "SENTENCE_ORDERING",
+      "name": "Sentence / word ordering",
+      "name_vi": "Sắp xếp câu / từ",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Sắp xếp các câu rời thành đoạn hội thoại / đoạn văn / thư mạch lạc, hoặc sắp xếp từ thành câu hoàn chỉnh",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Q15-19 (5 câu) — 'best arrangement of utterances or sentences'",
+        "THCS": "Hà Nội: sentence ordering; Nghệ An Q16-18, Q28; Đắk Lắk"
+      }
+    },
+    {
+      "concept_id": 13,
+      "skill_code": "COMMUNICATIVE_EXCHANGE",
+      "name": "Communicative exchange",
+      "name_vi": "Giao tiếp xã hội",
+      "domain": "Discourse & Communication",
+      "level": 2,
+      "description": "Chọn câu hoàn thành hội thoại giao tiếp (chào hỏi, đề nghị, đồng ý, từ chối...)",
+      "exam_sections": {
+        "THPT_old": "Q1-2 (2 câu) — 'best completes each exchange'",
+        "THPT_new": "Lồng vào sentence arrangement (dialogue)",
+        "THCS": "HCM Q13-14; Nghệ An Q1-4; Hà Nội; Đắk Lắk — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 14,
+      "skill_code": "CONNECTOR_COHESION",
+      "name": "Connector & cohesion",
+      "name_vi": "Liên từ và liên kết văn bản",
+      "domain": "Discourse & Communication",
+      "level": 2,
+      "description": "Hiểu và sử dụng connector (however, therefore, although, furthermore...), cohesion devices",
+      "exam_sections": {
+        "THPT_old": "Trong Grammar-Vocab MCQ + Cloze",
+        "THPT_new": "Gap-fill leaflet Q30 (However/Otherwise/Though/While), passage Q39 (Therefore/Furthermore/Although/However)",
+        "THCS": "Nghệ An Q39, HCM Q6, trong cloze test"
+      }
+    },
+    {
+      "concept_id": 15,
+      "skill_code": "CLOZE_PASSAGE",
+      "name": "Cloze passage",
+      "name_vi": "Điền từ vào đoạn văn",
+      "domain": "Discourse & Communication",
+      "level": 3,
+      "description": "Đọc đoạn văn và điền từ/cụm từ vào chỗ trống (kết hợp ngữ pháp + từ vựng + ngữ cảnh)",
+      "exam_sections": {
+        "THPT_old": "Q34-38 (5 câu) — 'correct word or phrase that best fits each numbered blank'",
+        "THPT_new": "Q9-14 (news/notice, 6 câu), Q30-35 (leaflet, 6 câu), Q36-40 (passage, 5 câu)",
+        "THCS": "HCM Q17-22 (6 câu); Nghệ An Q33-35 + Q36-40; tất cả các tỉnh 5-10 câu"
+      }
+    },
+    {
+      "concept_id": 16,
+      "skill_code": "DISCOURSE_ARRANGEMENT",
+      "name": "Discourse arrangement",
+      "name_vi": "Sắp xếp đoạn văn mạch lạc",
+      "domain": "Discourse & Communication",
+      "level": 4,
+      "description": "Sắp xếp các câu thành đoạn văn / bài viết mạch lạc (paragraph ordering), khác với sentence ordering ở mức độ phức tạp cao hơn",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Q15, Q18, Q19 — sắp xếp đoạn văn (letter, descriptive paragraph)",
+        "THCS": "Nghệ An Q28; Hà Nội"
+      }
+    },
+    {
+      "concept_id": 17,
+      "skill_code": "LOCATE_INFORMATION",
+      "name": "Locate information",
+      "name_vi": "Xác định vị trí thông tin",
+      "domain": "Reading Comprehension",
+      "level": 2,
+      "description": "Tìm vị trí thông tin cụ thể trong bài đọc (which paragraph mentions...)",
+      "exam_sections": {
+        "THPT_old": "Không có dạng riêng",
+        "THPT_new": "Q7-8 — 'Which paragraph mentions approaches to different weather patterns?'",
+        "THCS": "Không phổ biến"
+      }
+    },
+    {
+      "concept_id": 18,
+      "skill_code": "IDENTIFY_DETAILS",
+      "name": "Identify details",
+      "name_vi": "Nhận diện chi tiết",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Trả lời câu hỏi chi tiết dựa trên thông tin trực tiếp trong bài đọc (According to paragraph X...)",
+      "exam_sections": {
+        "THPT_old": "Trong cả 2 bài reading (Q39-50)",
+        "THPT_new": "Q2, Q6, Q20, Q23, Q24 — 'According to paragraph...'",
+        "THCS": "Nghệ An Q11, Q13; HCM Q23-26; tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 19,
+      "skill_code": "TRUE_FALSE_JUDGMENT",
+      "name": "True/False & NOT TRUE judgment",
+      "name_vi": "Phán đoán Đúng/Sai / NOT TRUE",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Xác định câu nào đúng/sai so với bài đọc, hoặc tìm thông tin NOT TRUE / NOT mentioned / EXCEPT",
+      "exam_sections": {
+        "THPT_old": "Q49 — 'Which is NOT TRUE according to the passage?'",
+        "THPT_new": "Q2 (NOT mentioned), Q6 (Which is TRUE)",
+        "THCS": "HCM Q23-26 (True/False); Sóc Trăng (True/False); Nghệ An Q15"
+      }
+    },
+    {
+      "concept_id": 20,
+      "skill_code": "MAIN_IDEA",
+      "name": "Main idea",
+      "name_vi": "Ý chính",
+      "domain": "Reading Comprehension",
+      "level": 4,
+      "description": "Xác định ý chính / chủ đề chính của toàn bài hoặc một đoạn (What is the passage mainly about?)",
+      "exam_sections": {
+        "THPT_old": "Q39 — 'The passage is mainly about'",
+        "THPT_new": "Q22, Q29 — 'Which best summarises paragraph/passage?'",
+        "THCS": "Nghệ An Q10 — 'main idea of the passage'; HCM Q27; tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 21,
+      "skill_code": "BEST_TITLE_SUMMARY",
+      "name": "Best title / summary",
+      "name_vi": "Tiêu đề / tóm tắt",
+      "domain": "Reading Comprehension",
+      "level": 4,
+      "description": "Chọn tiêu đề phù hợp nhất hoặc tóm tắt nội dung bài đọc",
+      "exam_sections": {
+        "THPT_old": "Q44 — 'Which can be the main idea' (overlaps with best title)",
+        "THPT_new": "Q22 — 'best summarises paragraph 2', Q29 — 'best summarises the passage'",
+        "THCS": "HCM Q27 — 'best title'; các tỉnh khác"
+      }
+    },
+    {
+      "concept_id": 22,
+      "skill_code": "VOCABULARY_IN_CONTEXT",
+      "name": "Vocabulary in context",
+      "name_vi": "Từ vựng trong ngữ cảnh",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Xác định nghĩa của từ/cụm từ trong ngữ cảnh bài đọc (The word X in paragraph Y mostly means...)",
+      "exam_sections": {
+        "THPT_old": "Q42 — 'closest in meaning to' (in reading), Q45-46",
+        "THPT_new": "Q1 — 'The word settle mostly means', Q5 — 'OPPOSITE in meaning', Q21 — 'manipulated mostly means'",
+        "THCS": "Nghệ An Q14 — 'wisely mostly means'; HCM Q28; tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 23,
+      "skill_code": "PRONOUN_REFERENCE",
+      "name": "Pronoun reference",
+      "name_vi": "Tham chiếu đại từ",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Xác định đại từ (it, they, this, the practice...) tham chiếu đến danh từ/cụm từ nào",
+      "exam_sections": {
+        "THPT_old": "Q40 — 'The word They in paragraph 2 refers to', Q47",
+        "THPT_new": "Q3 — 'The word their refers to', Q25 — 'the practice refers to'",
+        "THCS": "Nghệ An Q12 — 'The word they refers to'"
+      }
+    },
+    {
+      "concept_id": 24,
+      "skill_code": "INFERENCE",
+      "name": "Inference",
+      "name_vi": "Suy luận",
+      "domain": "Reading Comprehension",
+      "level": 5,
+      "description": "Suy luận thông tin không được nói trực tiếp (What can be inferred...? Which can be inferred...?)",
+      "exam_sections": {
+        "THPT_old": "Q50 — 'Which can be inferred from the passage?'",
+        "THPT_new": "Q27 — 'Which can be inferred from the passage?'",
+        "THCS": "Nghệ An Q13, Q15; các tỉnh khác"
+      }
+    },
+    {
+      "concept_id": 25,
+      "skill_code": "SENTENCE_INSERTION",
+      "name": "Sentence insertion",
+      "name_vi": "Chèn câu vào đoạn văn",
+      "domain": "Reading Comprehension",
+      "level": 4,
+      "description": "Chọn vị trí tốt nhất để chèn một câu cho trước vào đoạn văn (Where does the sentence best fit? [I] [II] [III] [IV])",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Q28 — 'Where in the passage does the following sentence best fit?'",
+        "THCS": "Hà Nội — 'insert sentence into paragraph'"
+      }
+    },
+    {
+      "concept_id": 26,
+      "skill_code": "SIGN_NOTICE_READING",
+      "name": "Sign / notice reading",
+      "name_vi": "Đọc biển báo / thông báo",
+      "domain": "Reading Comprehension",
+      "level": 2,
+      "description": "Đọc hiểu biển báo, thông báo, tin nhắn, nội quy ngắn và chọn ý đúng",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Không có section riêng — lồng vào gap-fill notice",
+        "THCS": "HCM Q15-16 (2 câu); Nghệ An Q33-35 (notice cloze); Hà Nội; Hà Tĩnh Q5-7; Đắk Lắk"
+      }
+    },
+    {
+      "concept_id": 27,
+      "skill_code": "SENTENCE_BUILDING_FROM_CUES",
+      "name": "Sentence building from cues",
+      "name_vi": "Viết câu từ gợi ý",
+      "domain": "Writing",
+      "level": 3,
+      "description": "Hoàn thành câu từ các từ/cụm từ gợi ý cho trước. MC hoặc tự luận.",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Không có",
+        "THCS": "Sóc Trăng (tự luận 4 câu); Đắk Lắk (MC)"
+      }
+    },
+    {
+      "concept_id": 28,
+      "skill_code": "PARAGRAPH_WRITING",
+      "name": "Paragraph writing",
+      "name_vi": "Viết đoạn văn",
+      "domain": "Writing",
+      "level": 5,
+      "description": "Viết đoạn văn 100-120 từ về chủ đề cho trước (môi trường, học ngoại ngữ, vấn đề xã hội...)",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Không có",
+        "THCS": "Quảng Ngãi (tự luận, 3.0 điểm)"
+      }
+    }
+  ]
+}

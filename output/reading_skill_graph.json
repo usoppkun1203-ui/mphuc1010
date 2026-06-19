@@ -1,0 +1,540 @@
+{
+  "graph_id": "ENGLISH_EXAM_SKILL_GRAPH",
+  "version": "1.0.0",
+  "created_at": "2026-06-15",
+  "description": "English exam skill taxonomy and dependency graph derived from actual THCS (tuyển sinh 10) and THPT (tốt nghiệp) exam papers 2023-2026. Edge semantics: A → B means skill A is a prerequisite or supporting skill for B.",
+  "source_exams": {
+    "THPT_old_format": { "years": [2023, 2024], "questions": 50, "duration_min": 60 },
+    "THPT_new_format": { "years": [2025], "questions": 40, "duration_min": 50 },
+    "THCS_tuyen_sinh_10": { "years": [2025, 2026], "provinces_analyzed": ["HCM", "Ha Noi", "Ha Tinh", "Nghe An", "Thai Nguyen", "Phu Yen", "Soc Trang", "Dak Lak", "Quang Ngai", "Ninh Thuan", "Tien Giang", "Ba Ria Vung Tau", "Binh Dinh", "Bac Lieu", "Bac Ninh", "Dien Bien", "Bac Kan", "Thai Binh", "Hai Duong", "Dong Thap", "An Giang"] }
+  },
+  "domains": [
+    "Phonology",
+    "Vocabulary",
+    "Grammar",
+    "Sentence Manipulation",
+    "Discourse & Communication",
+    "Reading Comprehension",
+    "Writing"
+  ],
+  "skill_groups": [
+    {
+      "group_id": "PHONOLOGY",
+      "name": "Phonology",
+      "description": "Nhận diện âm thanh và trọng âm của từ",
+      "skill_ids": [1, 2],
+      "skills": ["PRONUNCIATION", "WORD_STRESS"]
+    },
+    {
+      "group_id": "VOCABULARY",
+      "name": "Vocabulary",
+      "description": "Hiểu nghĩa từ, quan hệ từ vựng, biến đổi dạng từ",
+      "skill_ids": [3, 4, 5, 6],
+      "skills": ["WORD_MEANING", "SYNONYM_RECOGNITION", "ANTONYM_RECOGNITION", "WORD_FORMATION"]
+    },
+    {
+      "group_id": "GRAMMAR",
+      "name": "Grammar",
+      "description": "Cấu trúc ngữ pháp, nhận diện lỗi",
+      "skill_ids": [7, 8],
+      "skills": ["GRAMMAR_STRUCTURE", "ERROR_IDENTIFICATION"]
+    },
+    {
+      "group_id": "SENTENCE_MANIPULATION",
+      "name": "Sentence Manipulation",
+      "description": "Diễn giải, ghép, viết lại, sắp xếp câu",
+      "skill_ids": [9, 10, 11, 12],
+      "skills": ["SENTENCE_PARAPHRASE", "SENTENCE_COMBINING", "SENTENCE_TRANSFORMATION", "SENTENCE_ORDERING"]
+    },
+    {
+      "group_id": "DISCOURSE_COMMUNICATION",
+      "name": "Discourse & Communication",
+      "description": "Giao tiếp xã hội, liên kết đoạn văn, điền từ vào đoạn",
+      "skill_ids": [13, 14, 15, 16],
+      "skills": ["COMMUNICATIVE_EXCHANGE", "CONNECTOR_COHESION", "CLOZE_PASSAGE", "DISCOURSE_ARRANGEMENT"]
+    },
+    {
+      "group_id": "READING_COMPREHENSION",
+      "name": "Reading Comprehension",
+      "description": "Đọc hiểu chi tiết, ý chính, suy luận, tham chiếu, đọc biển báo",
+      "skill_ids": [17, 18, 19, 20, 21, 22, 23, 24, 25, 26],
+      "skills": ["LOCATE_INFORMATION", "IDENTIFY_DETAILS", "TRUE_FALSE_JUDGMENT", "MAIN_IDEA", "BEST_TITLE_SUMMARY", "VOCABULARY_IN_CONTEXT", "PRONOUN_REFERENCE", "INFERENCE", "SENTENCE_INSERTION", "SIGN_NOTICE_READING"]
+    },
+    {
+      "group_id": "WRITING",
+      "name": "Writing",
+      "description": "Viết đoạn văn, hoàn thành câu từ gợi ý",
+      "skill_ids": [27, 28],
+      "skills": ["SENTENCE_BUILDING_FROM_CUES", "PARAGRAPH_WRITING"]
+    }
+  ],
+  "nodes": [
+    {
+      "concept_id": 1,
+      "skill_code": "PRONUNCIATION",
+      "name": "Pronunciation",
+      "name_vi": "Phát âm",
+      "domain": "Phonology",
+      "level": 1,
+      "description": "Nhận diện nguyên âm / phụ âm được gạch chân khác với các từ còn lại",
+      "exam_sections": {
+        "THPT_old": "Q3-4 (2 câu)",
+        "THPT_new": "Không còn tách riêng — lồng vào gap-fill",
+        "THCS": "2-3 câu MC — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 2,
+      "skill_code": "WORD_STRESS",
+      "name": "Word stress",
+      "name_vi": "Trọng âm",
+      "domain": "Phonology",
+      "level": 1,
+      "description": "Nhận diện từ có vị trí trọng âm khác với các từ còn lại",
+      "exam_sections": {
+        "THPT_old": "Q5-6 (2 câu)",
+        "THPT_new": "Không còn tách riêng — lồng vào gap-fill",
+        "THCS": "2 câu MC — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 3,
+      "skill_code": "WORD_MEANING",
+      "name": "Word meaning",
+      "name_vi": "Nghĩa từ vựng",
+      "domain": "Vocabulary",
+      "level": 1,
+      "description": "Hiểu nghĩa từ vựng riêng lẻ, collocation, phrasal verb",
+      "exam_sections": {
+        "THPT_old": "Trong phần Grammar-Vocab MCQ Q11-25",
+        "THPT_new": "Lồng vào gap-fill notice/leaflet/passage",
+        "THCS": "Trong phần Grammar-Vocab MCQ"
+      }
+    },
+    {
+      "concept_id": 4,
+      "skill_code": "SYNONYM_RECOGNITION",
+      "name": "Synonym recognition",
+      "name_vi": "Nhận diện từ đồng nghĩa",
+      "domain": "Vocabulary",
+      "level": 2,
+      "description": "Chọn từ/cụm từ CLOSEST in meaning với từ được gạch chân",
+      "exam_sections": {
+        "THPT_old": "Q7-8 (2 câu) — section riêng",
+        "THPT_new": "Lồng vào reading comprehension",
+        "THCS": "1-2 câu MC (Nghệ An, Phú Yên, Thái Nguyên)"
+      }
+    },
+    {
+      "concept_id": 5,
+      "skill_code": "ANTONYM_RECOGNITION",
+      "name": "Antonym recognition",
+      "name_vi": "Nhận diện từ trái nghĩa",
+      "domain": "Vocabulary",
+      "level": 2,
+      "description": "Chọn từ/cụm từ OPPOSITE in meaning với từ được gạch chân",
+      "exam_sections": {
+        "THPT_old": "Q9-10 (1-2 câu) — section riêng",
+        "THPT_new": "Lồng vào reading comprehension (e.g. Q5 'OPPOSITE in meaning')",
+        "THCS": "1-2 câu MC (Nghệ An, Phú Yên)"
+      }
+    },
+    {
+      "concept_id": 6,
+      "skill_code": "WORD_FORMATION",
+      "name": "Word formation",
+      "name_vi": "Biến đổi dạng từ",
+      "domain": "Vocabulary",
+      "level": 2,
+      "description": "Biến đổi dạng từ (noun→adj, verb→adv, thêm prefix/suffix...). MC hoặc tự luận.",
+      "exam_sections": {
+        "THPT_old": "Không có section riêng — lồng vào Grammar-Vocab MCQ",
+        "THPT_new": "Lồng vào gap-fill (e.g. Q10 competition/competitive/compete/competitively)",
+        "THCS": "HCM: 6 câu tự luận (V. Word forms); Quảng Ngãi: tự luận; Nghệ An: lồng vào MC (Q9, Q36)"
+      }
+    },
+    {
+      "concept_id": 7,
+      "skill_code": "GRAMMAR_STRUCTURE",
+      "name": "Grammar structure",
+      "name_vi": "Cấu trúc ngữ pháp",
+      "domain": "Grammar",
+      "level": 2,
+      "description": "Thì, câu điều kiện, mệnh đề quan hệ, bị động, giới từ, mạo từ, reported speech, wish...",
+      "exam_sections": {
+        "THPT_old": "Q11-25 (15-19 câu) — section lớn nhất",
+        "THPT_new": "Lồng vào gap-fill notice/passage (Q9-14, Q30-40)",
+        "THCS": "10-14 câu MC — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 8,
+      "skill_code": "ERROR_IDENTIFICATION",
+      "name": "Error identification",
+      "name_vi": "Nhận diện lỗi sai",
+      "domain": "Grammar",
+      "level": 3,
+      "description": "Tìm phần gạch chân có lỗi ngữ pháp/từ vựng trong câu",
+      "exam_sections": {
+        "THPT_old": "Q31-33 (3 câu)",
+        "THPT_new": "Không còn section riêng",
+        "THCS": "2-3 câu MC (Nghệ An Q21-23, Phú Yên, Thái Nguyên)"
+      }
+    },
+    {
+      "concept_id": 9,
+      "skill_code": "SENTENCE_PARAPHRASE",
+      "name": "Sentence paraphrase",
+      "name_vi": "Diễn giải câu",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Chọn câu closest in meaning / best paraphrases câu cho trước",
+      "exam_sections": {
+        "THPT_old": "Q28-30 (2 câu) — 'sentence closest in meaning'",
+        "THPT_new": "Lồng vào reading (Q4, Q26 — 'best paraphrases the underlined sentence')",
+        "THCS": "Nghệ An Q29-31, các tỉnh khác: 'sentence rewriting MC'"
+      }
+    },
+    {
+      "concept_id": 10,
+      "skill_code": "SENTENCE_COMBINING",
+      "name": "Sentence combining",
+      "name_vi": "Ghép câu",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Ghép 2 câu thành 1 câu sử dụng connector, mệnh đề quan hệ, participial phrase",
+      "exam_sections": {
+        "THPT_old": "Q26-27 (2 câu) — 'best combines each pair'",
+        "THPT_new": "Không còn section riêng",
+        "THCS": "Nghệ An Q26-27, Sóc Trăng (tự luận 3 câu)"
+      }
+    },
+    {
+      "concept_id": 11,
+      "skill_code": "SENTENCE_TRANSFORMATION",
+      "name": "Sentence transformation",
+      "name_vi": "Viết lại câu",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Viết lại câu giữ nguyên nghĩa (wish, passive, reported speech, conditional, although/despite...). MC hoặc tự luận.",
+      "exam_sections": {
+        "THPT_old": "Lồng vào 'sentence closest in meaning'",
+        "THPT_new": "Không có",
+        "THCS": "HCM Q37-40 (tự luận); Hà Tĩnh Q36-40 (tự luận); Sóc Trăng (tự luận); Quảng Ngãi (tự luận)"
+      }
+    },
+    {
+      "concept_id": 12,
+      "skill_code": "SENTENCE_ORDERING",
+      "name": "Sentence / word ordering",
+      "name_vi": "Sắp xếp câu / từ",
+      "domain": "Sentence Manipulation",
+      "level": 3,
+      "description": "Sắp xếp các câu rời thành đoạn hội thoại / đoạn văn / thư mạch lạc, hoặc sắp xếp từ thành câu hoàn chỉnh",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Q15-19 (5 câu) — 'best arrangement of utterances or sentences'",
+        "THCS": "Hà Nội: sentence ordering; Nghệ An Q16-18, Q28; Đắk Lắk"
+      }
+    },
+    {
+      "concept_id": 13,
+      "skill_code": "COMMUNICATIVE_EXCHANGE",
+      "name": "Communicative exchange",
+      "name_vi": "Giao tiếp xã hội",
+      "domain": "Discourse & Communication",
+      "level": 2,
+      "description": "Chọn câu hoàn thành hội thoại giao tiếp (chào hỏi, đề nghị, đồng ý, từ chối...)",
+      "exam_sections": {
+        "THPT_old": "Q1-2 (2 câu) — 'best completes each exchange'",
+        "THPT_new": "Lồng vào sentence arrangement (dialogue)",
+        "THCS": "HCM Q13-14; Nghệ An Q1-4; Hà Nội; Đắk Lắk — tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 14,
+      "skill_code": "CONNECTOR_COHESION",
+      "name": "Connector & cohesion",
+      "name_vi": "Liên từ và liên kết văn bản",
+      "domain": "Discourse & Communication",
+      "level": 2,
+      "description": "Hiểu và sử dụng connector (however, therefore, although, furthermore...), cohesion devices",
+      "exam_sections": {
+        "THPT_old": "Trong Grammar-Vocab MCQ + Cloze",
+        "THPT_new": "Gap-fill leaflet Q30 (However/Otherwise/Though/While), passage Q39 (Therefore/Furthermore/Although/However)",
+        "THCS": "Nghệ An Q39, HCM Q6, trong cloze test"
+      }
+    },
+    {
+      "concept_id": 15,
+      "skill_code": "CLOZE_PASSAGE",
+      "name": "Cloze passage",
+      "name_vi": "Điền từ vào đoạn văn",
+      "domain": "Discourse & Communication",
+      "level": 3,
+      "description": "Đọc đoạn văn và điền từ/cụm từ vào chỗ trống (kết hợp ngữ pháp + từ vựng + ngữ cảnh)",
+      "exam_sections": {
+        "THPT_old": "Q34-38 (5 câu) — 'correct word or phrase that best fits each numbered blank'",
+        "THPT_new": "Q9-14 (news/notice, 6 câu), Q30-35 (leaflet, 6 câu), Q36-40 (passage, 5 câu)",
+        "THCS": "HCM Q17-22 (6 câu); Nghệ An Q33-35 + Q36-40; tất cả các tỉnh 5-10 câu"
+      }
+    },
+    {
+      "concept_id": 16,
+      "skill_code": "DISCOURSE_ARRANGEMENT",
+      "name": "Discourse arrangement",
+      "name_vi": "Sắp xếp đoạn văn mạch lạc",
+      "domain": "Discourse & Communication",
+      "level": 4,
+      "description": "Sắp xếp các câu thành đoạn văn / bài viết mạch lạc (paragraph ordering), khác với sentence ordering ở mức độ phức tạp cao hơn",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Q15, Q18, Q19 — sắp xếp đoạn văn (letter, descriptive paragraph)",
+        "THCS": "Nghệ An Q28; Hà Nội"
+      }
+    },
+    {
+      "concept_id": 17,
+      "skill_code": "LOCATE_INFORMATION",
+      "name": "Locate information",
+      "name_vi": "Xác định vị trí thông tin",
+      "domain": "Reading Comprehension",
+      "level": 2,
+      "description": "Tìm vị trí thông tin cụ thể trong bài đọc (which paragraph mentions...)",
+      "exam_sections": {
+        "THPT_old": "Không có dạng riêng",
+        "THPT_new": "Q7-8 — 'Which paragraph mentions approaches to different weather patterns?'",
+        "THCS": "Không phổ biến"
+      }
+    },
+    {
+      "concept_id": 18,
+      "skill_code": "IDENTIFY_DETAILS",
+      "name": "Identify details",
+      "name_vi": "Nhận diện chi tiết",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Trả lời câu hỏi chi tiết dựa trên thông tin trực tiếp trong bài đọc (According to paragraph X...)",
+      "exam_sections": {
+        "THPT_old": "Trong cả 2 bài reading (Q39-50)",
+        "THPT_new": "Q2, Q6, Q20, Q23, Q24 — 'According to paragraph...'",
+        "THCS": "Nghệ An Q11, Q13; HCM Q23-26; tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 19,
+      "skill_code": "TRUE_FALSE_JUDGMENT",
+      "name": "True/False & NOT TRUE judgment",
+      "name_vi": "Phán đoán Đúng/Sai / NOT TRUE",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Xác định câu nào đúng/sai so với bài đọc, hoặc tìm thông tin NOT TRUE / NOT mentioned / EXCEPT",
+      "exam_sections": {
+        "THPT_old": "Q49 — 'Which is NOT TRUE according to the passage?'",
+        "THPT_new": "Q2 (NOT mentioned), Q6 (Which is TRUE)",
+        "THCS": "HCM Q23-26 (True/False); Sóc Trăng (True/False); Nghệ An Q15"
+      }
+    },
+    {
+      "concept_id": 20,
+      "skill_code": "MAIN_IDEA",
+      "name": "Main idea",
+      "name_vi": "Ý chính",
+      "domain": "Reading Comprehension",
+      "level": 4,
+      "description": "Xác định ý chính / chủ đề chính của toàn bài hoặc một đoạn (What is the passage mainly about?)",
+      "exam_sections": {
+        "THPT_old": "Q39 — 'The passage is mainly about'",
+        "THPT_new": "Q22, Q29 — 'Which best summarises paragraph/passage?'",
+        "THCS": "Nghệ An Q10 — 'main idea of the passage'; HCM Q27; tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 21,
+      "skill_code": "BEST_TITLE_SUMMARY",
+      "name": "Best title / summary",
+      "name_vi": "Tiêu đề / tóm tắt",
+      "domain": "Reading Comprehension",
+      "level": 4,
+      "description": "Chọn tiêu đề phù hợp nhất hoặc tóm tắt nội dung bài đọc",
+      "exam_sections": {
+        "THPT_old": "Q44 — 'Which can be the main idea' (overlaps with best title)",
+        "THPT_new": "Q22 — 'best summarises paragraph 2', Q29 — 'best summarises the passage'",
+        "THCS": "HCM Q27 — 'best title'; các tỉnh khác"
+      }
+    },
+    {
+      "concept_id": 22,
+      "skill_code": "VOCABULARY_IN_CONTEXT",
+      "name": "Vocabulary in context",
+      "name_vi": "Từ vựng trong ngữ cảnh",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Xác định nghĩa của từ/cụm từ trong ngữ cảnh bài đọc (The word X in paragraph Y mostly means...)",
+      "exam_sections": {
+        "THPT_old": "Q42 — 'closest in meaning to' (in reading), Q45-46",
+        "THPT_new": "Q1 — 'The word settle mostly means', Q5 — 'OPPOSITE in meaning', Q21 — 'manipulated mostly means'",
+        "THCS": "Nghệ An Q14 — 'wisely mostly means'; HCM Q28; tất cả các tỉnh"
+      }
+    },
+    {
+      "concept_id": 23,
+      "skill_code": "PRONOUN_REFERENCE",
+      "name": "Pronoun reference",
+      "name_vi": "Tham chiếu đại từ",
+      "domain": "Reading Comprehension",
+      "level": 3,
+      "description": "Xác định đại từ (it, they, this, the practice...) tham chiếu đến danh từ/cụm từ nào",
+      "exam_sections": {
+        "THPT_old": "Q40 — 'The word They in paragraph 2 refers to', Q47",
+        "THPT_new": "Q3 — 'The word their refers to', Q25 — 'the practice refers to'",
+        "THCS": "Nghệ An Q12 — 'The word they refers to'"
+      }
+    },
+    {
+      "concept_id": 24,
+      "skill_code": "INFERENCE",
+      "name": "Inference",
+      "name_vi": "Suy luận",
+      "domain": "Reading Comprehension",
+      "level": 5,
+      "description": "Suy luận thông tin không được nói trực tiếp (What can be inferred...? Which can be inferred...?)",
+      "exam_sections": {
+        "THPT_old": "Q50 — 'Which can be inferred from the passage?'",
+        "THPT_new": "Q27 — 'Which can be inferred from the passage?'",
+        "THCS": "Nghệ An Q13, Q15; các tỉnh khác"
+      }
+    },
+    {
+      "concept_id": 25,
+      "skill_code": "SENTENCE_INSERTION",
+      "name": "Sentence insertion",
+      "name_vi": "Chèn câu vào đoạn văn",
+      "domain": "Reading Comprehension",
+      "level": 4,
+      "description": "Chọn vị trí tốt nhất để chèn một câu cho trước vào đoạn văn (Where does the sentence best fit? [I] [II] [III] [IV])",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Q28 — 'Where in the passage does the following sentence best fit?'",
+        "THCS": "Hà Nội — 'insert sentence into paragraph'"
+      }
+    },
+    {
+      "concept_id": 26,
+      "skill_code": "SIGN_NOTICE_READING",
+      "name": "Sign / notice reading",
+      "name_vi": "Đọc biển báo / thông báo",
+      "domain": "Reading Comprehension",
+      "level": 2,
+      "description": "Đọc hiểu biển báo, thông báo, tin nhắn, nội quy ngắn và chọn ý đúng",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Không có section riêng — lồng vào gap-fill notice",
+        "THCS": "HCM Q15-16 (2 câu); Nghệ An Q33-35 (notice cloze); Hà Nội; Hà Tĩnh Q5-7; Đắk Lắk"
+      }
+    },
+    {
+      "concept_id": 27,
+      "skill_code": "SENTENCE_BUILDING_FROM_CUES",
+      "name": "Sentence building from cues",
+      "name_vi": "Viết câu từ gợi ý",
+      "domain": "Writing",
+      "level": 3,
+      "description": "Hoàn thành câu từ các từ/cụm từ gợi ý cho trước. MC hoặc tự luận.",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Không có",
+        "THCS": "Sóc Trăng (tự luận 4 câu); Đắk Lắk (MC)"
+      }
+    },
+    {
+      "concept_id": 28,
+      "skill_code": "PARAGRAPH_WRITING",
+      "name": "Paragraph writing",
+      "name_vi": "Viết đoạn văn",
+      "domain": "Writing",
+      "level": 5,
+      "description": "Viết đoạn văn 100-120 từ về chủ đề cho trước (môi trường, học ngoại ngữ, vấn đề xã hội...)",
+      "exam_sections": {
+        "THPT_old": "Không có",
+        "THPT_new": "Không có",
+        "THCS": "Quảng Ngãi (tự luận, 3.0 điểm)"
+      }
+    }
+  ],
+  "edges": [
+    {"from": 1, "to": 3, "relation": "prerequisite", "from_skill": "PRONUNCIATION", "to_skill": "WORD_MEANING", "rationale": "Phát âm đúng giúp phân biệt và ghi nhớ nghĩa từ"},
+    {"from": 2, "to": 3, "relation": "prerequisite", "from_skill": "WORD_STRESS", "to_skill": "WORD_MEANING", "rationale": "Trọng âm giúp nhận diện từ loại và nghĩa từ"},
+
+    {"from": 3, "to": 4, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "SYNONYM_RECOGNITION", "rationale": "Hiểu nghĩa từ gốc mới so sánh được với từ đồng nghĩa"},
+    {"from": 3, "to": 5, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "ANTONYM_RECOGNITION", "rationale": "Hiểu nghĩa từ gốc mới tìm được từ trái nghĩa"},
+    {"from": 3, "to": 6, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "WORD_FORMATION", "rationale": "Hiểu nghĩa gốc mới biến đổi dạng từ đúng"},
+    {"from": 7, "to": 6, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "WORD_FORMATION", "rationale": "Hiểu cấu trúc câu mới chọn đúng dạng từ cần điền"},
+
+    {"from": 3, "to": 7, "relation": "supporting", "from_skill": "WORD_MEANING", "to_skill": "GRAMMAR_STRUCTURE", "rationale": "Vốn từ hỗ trợ hiểu cấu trúc ngữ pháp"},
+    {"from": 7, "to": 8, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "ERROR_IDENTIFICATION", "rationale": "Nắm vững ngữ pháp mới nhận ra lỗi sai"},
+    {"from": 6, "to": 8, "relation": "supporting", "from_skill": "WORD_FORMATION", "to_skill": "ERROR_IDENTIFICATION", "rationale": "Hiểu dạng từ giúp phát hiện lỗi sai dạng từ"},
+
+    {"from": 3, "to": 9, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "SENTENCE_PARAPHRASE", "rationale": "Hiểu nghĩa từ mới diễn giải được câu"},
+    {"from": 4, "to": 9, "relation": "prerequisite", "from_skill": "SYNONYM_RECOGNITION", "to_skill": "SENTENCE_PARAPHRASE", "rationale": "Nhận diện từ đồng nghĩa là cốt lõi của paraphrase"},
+    {"from": 7, "to": 9, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "SENTENCE_PARAPHRASE", "rationale": "Hiểu ngữ pháp mới chuyển đổi cấu trúc câu giữ nguyên nghĩa"},
+
+    {"from": 7, "to": 10, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "SENTENCE_COMBINING", "rationale": "Hiểu ngữ pháp (mệnh đề quan hệ, participial phrase) mới ghép câu"},
+    {"from": 14, "to": 10, "relation": "prerequisite", "from_skill": "CONNECTOR_COHESION", "to_skill": "SENTENCE_COMBINING", "rationale": "Hiểu connector mới ghép 2 câu đúng cách"},
+
+    {"from": 9, "to": 11, "relation": "prerequisite", "from_skill": "SENTENCE_PARAPHRASE", "to_skill": "SENTENCE_TRANSFORMATION", "rationale": "Diễn giải câu là nền tảng để viết lại câu"},
+    {"from": 7, "to": 11, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "SENTENCE_TRANSFORMATION", "rationale": "Biến đổi câu đòi hỏi kiến thức ngữ pháp sâu (wish, passive, reported speech)"},
+
+    {"from": 14, "to": 12, "relation": "prerequisite", "from_skill": "CONNECTOR_COHESION", "to_skill": "SENTENCE_ORDERING", "rationale": "Hiểu connector/cohesion mới sắp xếp câu mạch lạc"},
+    {"from": 9, "to": 12, "relation": "supporting", "from_skill": "SENTENCE_PARAPHRASE", "to_skill": "SENTENCE_ORDERING", "rationale": "Hiểu nghĩa câu giúp sắp xếp đúng thứ tự logic"},
+
+    {"from": 3, "to": 13, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "COMMUNICATIVE_EXCHANGE", "rationale": "Vốn từ cần thiết cho giao tiếp"},
+    {"from": 7, "to": 13, "relation": "supporting", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "COMMUNICATIVE_EXCHANGE", "rationale": "Ngữ pháp hỗ trợ hiểu và đáp hội thoại"},
+
+    {"from": 3, "to": 14, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "CONNECTOR_COHESION", "rationale": "Hiểu nghĩa connector (however, therefore, although...) thuộc về vocabulary"},
+
+    {"from": 3, "to": 15, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "CLOZE_PASSAGE", "rationale": "Vốn từ là nền tảng điền từ"},
+    {"from": 7, "to": 15, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "CLOZE_PASSAGE", "rationale": "Ngữ pháp giúp chọn đúng dạng từ/cấu trúc trong cloze"},
+    {"from": 14, "to": 15, "relation": "prerequisite", "from_skill": "CONNECTOR_COHESION", "to_skill": "CLOZE_PASSAGE", "rationale": "Connector/cohesion thường xuất hiện trong cloze"},
+    {"from": 6, "to": 15, "relation": "supporting", "from_skill": "WORD_FORMATION", "to_skill": "CLOZE_PASSAGE", "rationale": "Word formation giúp chọn đúng dạng từ (noun/adj/adv) trong cloze"},
+
+    {"from": 12, "to": 16, "relation": "prerequisite", "from_skill": "SENTENCE_ORDERING", "to_skill": "DISCOURSE_ARRANGEMENT", "rationale": "Sắp xếp câu đơn giản → sắp xếp đoạn văn phức tạp"},
+    {"from": 14, "to": 16, "relation": "prerequisite", "from_skill": "CONNECTOR_COHESION", "to_skill": "DISCOURSE_ARRANGEMENT", "rationale": "Hiểu liên kết mạch lạc mới sắp xếp đoạn văn đúng"},
+
+    {"from": 3, "to": 17, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "LOCATE_INFORMATION", "rationale": "Hiểu từ vựng mới scan được vị trí thông tin"},
+    {"from": 17, "to": 18, "relation": "prerequisite", "from_skill": "LOCATE_INFORMATION", "to_skill": "IDENTIFY_DETAILS", "rationale": "Tìm được vị trí mới nhận diện được chi tiết"},
+    {"from": 9, "to": 18, "relation": "supporting", "from_skill": "SENTENCE_PARAPHRASE", "to_skill": "IDENTIFY_DETAILS", "rationale": "Paraphrase giúp đối chiếu câu hỏi với nội dung bài đọc"},
+
+    {"from": 18, "to": 19, "relation": "prerequisite", "from_skill": "IDENTIFY_DETAILS", "to_skill": "TRUE_FALSE_JUDGMENT", "rationale": "Nhận diện chi tiết mới phán đoán đúng/sai"},
+    {"from": 9, "to": 19, "relation": "supporting", "from_skill": "SENTENCE_PARAPHRASE", "to_skill": "TRUE_FALSE_JUDGMENT", "rationale": "Paraphrase giúp so sánh câu phát biểu với bài đọc"},
+
+    {"from": 18, "to": 20, "relation": "prerequisite", "from_skill": "IDENTIFY_DETAILS", "to_skill": "MAIN_IDEA", "rationale": "Hiểu chi tiết mới tổng hợp được ý chính"},
+    {"from": 9, "to": 20, "relation": "supporting", "from_skill": "SENTENCE_PARAPHRASE", "to_skill": "MAIN_IDEA", "rationale": "Paraphrase giúp nhận ra ý chính dù diễn đạt khác"},
+
+    {"from": 20, "to": 21, "relation": "prerequisite", "from_skill": "MAIN_IDEA", "to_skill": "BEST_TITLE_SUMMARY", "rationale": "Hiểu ý chính mới chọn được tiêu đề / tóm tắt phù hợp"},
+
+    {"from": 3, "to": 22, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "VOCABULARY_IN_CONTEXT", "rationale": "Kiến thức từ vựng nền tảng giúp suy ra nghĩa từ mới trong ngữ cảnh"},
+    {"from": 4, "to": 22, "relation": "supporting", "from_skill": "SYNONYM_RECOGNITION", "to_skill": "VOCABULARY_IN_CONTEXT", "rationale": "Kỹ năng synonym giúp chọn nghĩa phù hợp trong context"},
+
+    {"from": 18, "to": 23, "relation": "prerequisite", "from_skill": "IDENTIFY_DETAILS", "to_skill": "PRONOUN_REFERENCE", "rationale": "Hiểu chi tiết trong câu trước/sau mới xác định được đại từ tham chiếu gì"},
+
+    {"from": 18, "to": 24, "relation": "prerequisite", "from_skill": "IDENTIFY_DETAILS", "to_skill": "INFERENCE", "rationale": "Cần hiểu chi tiết rồi mới suy luận được"},
+    {"from": 20, "to": 24, "relation": "prerequisite", "from_skill": "MAIN_IDEA", "to_skill": "INFERENCE", "rationale": "Hiểu ý chính giúp suy luận chính xác hơn"},
+    {"from": 14, "to": 24, "relation": "supporting", "from_skill": "CONNECTOR_COHESION", "to_skill": "INFERENCE", "rationale": "Connector cho biết quan hệ nhân quả/đối lập → hỗ trợ suy luận"},
+
+    {"from": 20, "to": 25, "relation": "prerequisite", "from_skill": "MAIN_IDEA", "to_skill": "SENTENCE_INSERTION", "rationale": "Hiểu ý chính đoạn mới biết chèn câu vào đâu"},
+    {"from": 14, "to": 25, "relation": "prerequisite", "from_skill": "CONNECTOR_COHESION", "to_skill": "SENTENCE_INSERTION", "rationale": "Cohesion devices cho biết câu nào tiếp nối câu nào"},
+    {"from": 18, "to": 25, "relation": "supporting", "from_skill": "IDENTIFY_DETAILS", "to_skill": "SENTENCE_INSERTION", "rationale": "Chi tiết giúp xác định vị trí logic chèn câu"},
+
+    {"from": 3, "to": 26, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "SIGN_NOTICE_READING", "rationale": "Hiểu từ vựng mới đọc hiểu biển báo"},
+    {"from": 17, "to": 26, "relation": "prerequisite", "from_skill": "LOCATE_INFORMATION", "to_skill": "SIGN_NOTICE_READING", "rationale": "Xác định thông tin chính trong biển báo/thông báo ngắn"},
+
+    {"from": 7, "to": 27, "relation": "prerequisite", "from_skill": "GRAMMAR_STRUCTURE", "to_skill": "SENTENCE_BUILDING_FROM_CUES", "rationale": "Viết câu từ gợi ý đòi hỏi ngữ pháp chính xác"},
+    {"from": 3, "to": 27, "relation": "prerequisite", "from_skill": "WORD_MEANING", "to_skill": "SENTENCE_BUILDING_FROM_CUES", "rationale": "Vốn từ giúp hoàn thành câu đúng nghĩa"},
+
+    {"from": 11, "to": 28, "relation": "prerequisite", "from_skill": "SENTENCE_TRANSFORMATION", "to_skill": "PARAGRAPH_WRITING", "rationale": "Viết lại câu đa dạng là nền tảng viết đoạn văn"},
+    {"from": 14, "to": 28, "relation": "prerequisite", "from_skill": "CONNECTOR_COHESION", "to_skill": "PARAGRAPH_WRITING", "rationale": "Connector/cohesion giúp đoạn văn mạch lạc"},
+    {"from": 20, "to": 28, "relation": "prerequisite", "from_skill": "MAIN_IDEA", "to_skill": "PARAGRAPH_WRITING", "rationale": "Hiểu cách tổ chức ý chính giúp viết đoạn văn có cấu trúc"},
+    {"from": 16, "to": 28, "relation": "supporting", "from_skill": "DISCOURSE_ARRANGEMENT", "to_skill": "PARAGRAPH_WRITING", "rationale": "Sắp xếp đoạn văn mạch lạc là kỹ năng nền cho viết"}
+  ]
+}

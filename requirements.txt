@@ -1,0 +1,16 @@
+# HTTP layer
+httpx[http2]>=0.27
+# HTML parsing
+beautifulsoup4>=4.12
+lxml>=5.2
+# Config
+PyYAML>=6.0
+# Retry/backoff
+tenacity>=8.3
+# Pretty console + progress
+rich>=13.7
+# Filename slugs (handles Vietnamese -> ascii)
+python-slugify>=8.0
+# JS-rendered / bot-protected pages (optional but recommended).
+# After install run:  python -m playwright install chromium
+playwright>=1.44

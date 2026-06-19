@@ -1,0 +1,24 @@
+# Crawled output (can be huge)
+output/
+!output/reading_skill_graph.json
+!output/reading_skill_nodes.json
+!output/question_bank.json
+!output/question_bank_analysis.json
+!output/workflow.md
+!output/skill_graph_package.zip
+data/
+
+# Logs & state
+*.log
+state.json
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Playwright
+.playwright/

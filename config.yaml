@@ -1,0 +1,56 @@
+# Cấu hình crawler đề thi tiếng Anh THCS/THPT.
+# Mọi giá trị đều đã có mặc định trong code — file này chỉ để GHI ĐÈ khi cần.
+# Chạy:  python run.py --config config.yaml
+log_level: INFO
+
+http:
+  timeout: 30
+  max_retries: 3
+  rate_limit_seconds: 1.5      # giãn cách tối thiểu giữa 2 request cùng 1 domain
+  verify_ssl: true
+  respect_robots: true         # đặt false để bỏ qua robots.txt (dùng thận trọng)
+  accept_language: "vi,en;q=0.8"
+
+browser:
+  enabled: true                # fallback Playwright khi site chặn bot / render JS
+  headless: true
+  nav_timeout: 45
+  fallback_statuses: [403, 429, 503]
+  fallback_on_empty_html: true
+  block_resources: ["font", "media"]
+  storage_state: ""            # đường dẫn storage_state.json (cookies cho social)
+
+search:
+  providers: ["duckduckgo"]    # thêm "bing", "google" nếu có API key trong env
+  max_results_per_query: 30
+  region: "vn-vi"
+  bing_api_key_env: "BING_API_KEY"
+  google_api_key_env: "GOOGLE_API_KEY"
+  google_cse_id_env: "GOOGLE_CSE_ID"
+
+download:
+  output_dir: "output"
+  max_file_mb: 80
+  skip_existing: true
+  write_sidecar: true          # ghi <file>.meta.json kèm mỗi file tải về
+  min_image_kb: 20             # bỏ qua ảnh quá nhỏ (logo/icon)
+  # allowed_exts: [pdf, doc, docx, ppt, pptx, xls, xlsx, rtf, odt, png, jpg, jpeg, gif, webp]
+
+crawl:
+  years_back: 5
+  years: []                    # vd [2022, 2023, 2024, 2025, 2026] để cố định năm
+  current_year: null           # null = lấy năm hiện tại của hệ thống
+  levels: ["THCS", "THPT"]
+  exam_types: ["giua_ky", "cuoi_ky", "tuyen_sinh_10", "tn_thpt", "thpt_qg"]
+  include_answer_keys: true
+  english_only: true           # chỉ giữ trang/đề tiếng Anh
+  require_year_match: false    # true = loại đề có năm ngoài khoảng years
+  max_pages: 400               # trần số trang tải về trong 1 lần chạy
+  max_depth: 2                 # độ sâu lần theo link từ mỗi trang gốc
+  concurrency: 6
+  max_queries: 120
+  seed_urls: []                # vd ["https://vndoc.com/de-thi-hoc-ki-1-lop-9"]
+  # extra_queries:             # truy vấn bổ sung tùy ý
+  #   - "đề thi tiếng anh lớp 9 học kì 1 có đáp án"
+  # site_search_domains / allow_domains / deny_domains:
+  #   để trống = dùng danh sách mặc định trong crawler/config.py
